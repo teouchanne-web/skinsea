@@ -40,22 +40,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Authentic Korean Skincare in Georgia | SKINSEA</title>
+    <title>Skinsea — Online Skincare Store in Georgia</title>
 
-    <meta name="description" content="Shop authentic Korean skincare in Georgia at SKINSEA. Discover Medicube, Anua, SKIN1004 and more Korean skincare products online." />
-
-    <!-- SKINSEA search engine and social sharing metadata -->
-    <link rel="canonical" href="https://skinsea.ge/index-en.html" />
-    <link rel="alternate" hreflang="ka" href="https://skinsea.ge/" />
-    <link rel="alternate" hreflang="en" href="https://skinsea.ge/index-en.html" />
-    <link rel="alternate" hreflang="x-default" href="https://skinsea.ge/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="SKINSEA" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:title" content="Authentic Korean Skincare in Georgia | SKINSEA" />
-    <meta property="og:description" content="Shop authentic Korean skincare in Georgia at SKINSEA. Discover Medicube, Anua, SKIN1004 and more Korean skincare products online." />
-    <meta property="og:url" content="https://skinsea.ge/index-en.html" />
-    <meta name="twitter:card" content="summary" />
+    <meta
+      name="description"
+      content="SKINSEA — authentic Korean skincare in Georgia. Discover Anua, Medicube and SKIN1004." />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -610,6 +599,56 @@
 
       .category-content h3 {
         font-size: 18px;
+      }
+
+      /* Expandable category layout (desktop and mobile) */
+      .category-more {
+        margin-top: 22px;
+      }
+      .category-more-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        width: fit-content;
+        margin: 0 auto;
+        padding: 13px 24px;
+        border: 1px solid var(--border);
+        border-radius: 50px;
+        background: var(--blue-light);
+        color: var(--blue-dark);
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+        list-style: none;
+        transition: background 0.2s;
+      }
+      .category-more-toggle::-webkit-details-marker {
+        display: none;
+      }
+      .category-more-toggle:hover {
+        background: #dceff5;
+      }
+      .category-more-chevron {
+        display: inline-block;
+        font-size: 20px;
+        line-height: 1;
+        transition: transform 0.2s;
+      }
+      .category-more[open] .category-more-chevron {
+        transform: rotate(180deg);
+      }
+      .category-grid-extra {
+        margin-top: 22px;
+      }
+      @media (max-width: 600px) {
+        .category-grid-featured,
+        .category-grid-extra {
+          grid-template-columns: 1fr;
+        }
+        .category-more-toggle {
+          width: 100%;
+        }
       }
 
       /* ================= PRODUCTS ================= */
@@ -2778,90 +2817,6 @@
           opacity: 0.62;
         }
       }
-    /* SKINSEA — extra soft water droplets (decorative only) */
-      .drop {
-        z-index: 0;
-        background: linear-gradient(145deg, rgba(255,255,255,.52), rgba(111,174,194,.16) 55%, rgba(63,132,156,.10));
-        box-shadow: inset 3px 4px 9px rgba(255,255,255,.5), 2px 6px 16px rgba(63,132,156,.055);
-      }
-      .hero > .container, .products > .container, .story > .container { position: relative; z-index: 1; }
-      .drop-4 { width: 28px; height: 37px; top: 17%; left: 9%; }
-      .drop-5 { width: 52px; height: 69px; top: 39%; left: 1%; }
-      .drop-6 { width: 22px; height: 30px; bottom: 13%; left: 17%; }
-      .drop-7 { width: 38px; height: 49px; top: 12%; right: 25%; }
-      .drop-8 { width: 24px; height: 33px; bottom: 23%; right: 2%; }
-      .drop-9 { width: 62px; height: 78px; top: 49%; right: 1%; }
-      .drop-10 { width: 17px; height: 23px; top: 32%; right: 11%; }
-      .drop-11 { width: 36px; height: 46px; bottom: 7%; left: 37%; }
-      @media (max-width: 600px) {
-        .drop { opacity: .55; }
-        .drop-5, .drop-9, .drop-11 { display: none; }
-        .drop-4 { left: 3%; }
-        .drop-7 { right: 4%; }
-      }
-
-      /* SKINSEA visible aqua droplets — stronger contrast, still behind content */
-      .hero > .drop, .products > .drop, .story > .drop {
-        opacity: 1 !important;
-        display: block !important;
-        background: linear-gradient(135deg, rgba(255,255,255,.96) 0%, rgba(159,219,236,.77) 35%, rgba(74,155,184,.48) 78%, rgba(48,124,156,.32) 100%);
-        border: 1px solid rgba(74,151,179,.32);
-        box-shadow: inset 5px 5px 10px rgba(255,255,255,.85), inset -5px -7px 11px rgba(58,134,164,.19), 4px 8px 16px rgba(51,124,151,.15);
-        pointer-events: none;
-      }
-      .hero > .drop::after, .products > .drop::after, .story > .drop::after {
-        content: ""; position: absolute; top: 17%; left: 22%; width: 25%; height: 17%;
-        border-radius: 50%; background: rgba(255,255,255,.82); filter: blur(2px);
-      }
-      .drop-12 {width:46px;height:59px;top:7%;left:22%}
-      .drop-13 {width:32px;height:41px;top:27%;left:1%}
-      .drop-14 {width:60px;height:75px;top:58%;left:6%}
-      .drop-15 {width:25px;height:33px;top:72%;left:28%}
-      .drop-16 {width:50px;height:65px;top:8%;right:3%}
-      .drop-17 {width:30px;height:40px;top:34%;right:5%}
-      .drop-18 {width:64px;height:82px;bottom:8%;right:9%}
-      .drop-19 {width:21px;height:28px;bottom:17%;right:31%}
-      .drop-20 {width:37px;height:48px;top:4%;left:48%}
-      .drop-21 {width:27px;height:36px;bottom:4%;left:52%}
-      .drop-22 {width:45px;height:59px;top:43%;right:16%}
-      .drop-23 {width:19px;height:26px;top:17%;left:36%}
-      @media(max-width:600px){
-        .hero > .drop, .products > .drop, .story > .drop {opacity:.78 !important;}
-        .drop-12,.drop-20,.drop-23 {display:none !important;}
-        .drop-14 {left:0%;width:40px;height:52px}
-        .drop-18 {right:0%;width:43px;height:57px}
-        .drop-22 {right:0%;width:29px;height:39px}
-      }
-      /* About us: only two small, discreet droplets */
-      .story > .drop.drop-16 { width: 19px !important; height: 25px !important; top: 12%; right: 5%; opacity: .6 !important; }
-      .story > .drop.drop-20 { width: 14px !important; height: 19px !important; top: 70%; left: 4%; opacity: .5 !important; }
-      @media (max-width: 600px) {
-        .story > .drop.drop-16 { width: 15px !important; height: 20px !important; right: 3%; }
-        .story > .drop.drop-20 { display: none !important; }
-      }
-
-    
-    
-      /* Desktop product gallery — same sizing as the Georgian storefront. */
-      @media (min-width: 601px) {
-        #productModal .skinsea-modal-gallery {
-          aspect-ratio: 1 / 1;
-          height: auto;
-          overflow: hidden;
-          border-radius: 18px;
-          background: #f3f7f6;
-        }
-        #productModal .skinsea-modal-gallery .product-modal-img {
-          display: block;
-          width: 100%;
-          height: 100%;
-          max-height: none;
-          aspect-ratio: 1 / 1;
-          object-fit: contain;
-          object-position: center;
-          border-radius: 18px;
-        }
-      }
     </style>
     <script
       src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"
@@ -2874,7 +2829,7 @@
     <!-- ================= TOP BAR ================= -->
 
     <div class="topbar">
-      ✦ Free delivery on orders over 100 GEL • Estimated delivery time: 1–2
+      ✦ Free delivery on orders over 100 GEL • Estimated delivery time: 1–3
       business days ✦
     </div>
 
@@ -2976,14 +2931,11 @@
     <!-- ================= HERO ================= -->
 
     <section class="hero">
-      <span class="drop drop-13" aria-hidden="true"></span>
-      <span class="drop drop-17" aria-hidden="true"></span>
-      <span class="drop drop-21" aria-hidden="true"></span>
-      <span class="drop drop-2" aria-hidden="true"></span>
-      <span class="drop drop-6" aria-hidden="true"></span>
-      <span class="drop drop-10" aria-hidden="true"></span>
+      <span class="drop drop-1"></span>
+      <span class="drop drop-2"></span>
+      <span class="drop drop-3"></span>
 
-<div class="container hero-grid">
+      <div class="container hero-grid">
         <div>
           <div class="eyebrow">✦ Your new skincare ritual</div>
 
@@ -3114,89 +3066,114 @@
           </div>
         </div>
 
-        <div class="category-grid">
+        <div class="category-grid category-grid-featured">
           <div class="category-card" onclick="filterCategory('serum')">
-            <img src="images/storyy.jpg" alt="Serums" />
-
+            <img alt="Serums" src="images/storyy.jpg" />
             <div class="category-overlay"></div>
-
             <div class="category-content">
               <div class="category-number">01</div>
-
               <h3>Serums</h3>
             </div>
           </div>
-
           <div class="category-card" onclick="filterCategory('cream')">
-            <img src="images/cream.jpg" alt="Creams" />
-
+            <img alt="Creams" src="images/cream.jpg" />
             <div class="category-overlay"></div>
-
             <div class="category-content">
               <div class="category-number">02</div>
-
               <h3>Creams</h3>
             </div>
           </div>
-          <div class="category-card" onclick="filterCategory('cleanser')">
-            <img src="images/cleanser1.png" alt="Facial Cleansers" />
-
+          <div class="category-card" onclick="filterCategory('sunscreen')">
+            <img alt="Sunscreens" src="images/spf.png" />
             <div class="category-overlay"></div>
-
             <div class="category-content">
               <div class="category-number">03</div>
-              <h3>Facial Cleansers</h3>
-            </div>
-          </div>
-
-          <div class="category-card" onclick="filterCategory('sunscreen')">
-            <img src="images/spf.png" alt="Sunscreens" />
-
-            <div class="category-overlay"></div>
-
-            <div class="category-content">
-              <div class="category-number">04</div>
-
               <h3>Sunscreens</h3>
             </div>
           </div>
-          <div class="category-card" onclick="filterCategory('devices')">
-            <img src="images/devices.png" alt="Beauty Devices" />
-            <div class="category-overlay"></div>
-            <div class="category-content">
-              <div class="category-number">05</div>
-              <h3>Beauty Devices</h3>
-            </div>
-          </div>
-          <div class="category-card" onclick="filterCategory('accessories')">
-            <img src="images/beauty.jpg" alt="Accessories" />
-            <div class="category-overlay"></div>
-            <div class="category-content">
-              <div class="category-number">06</div>
-              <h3>Accessories</h3>
-            </div>
-          </div>
-          <div class="category-card" onclick="filterCategory('mask')">
-            <img src="images/mask.png" alt="Face Masks" />
-            <div class="category-overlay"></div>
-            <div class="category-content">
-              <div class="category-number">07</div>
-              <h3>Masks</h3>
-            </div>
-          </div>
         </div>
+        <details class="category-more" id="category-more">
+          <summary class="category-more-toggle">
+            View All Categories
+            <span class="category-more-chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <div class="category-grid category-grid-extra">
+            <div class="category-card" onclick="filterCategory('cleanser')">
+              <img alt="Facial Cleansers" src="images/cleanser1.png" />
+              <div class="category-overlay"></div>
+              <div class="category-content">
+                <div class="category-number">04</div>
+                <h3>Facial Cleansers</h3>
+              </div>
+            </div>
+            <div class="category-card" onclick="filterCategory('devices')">
+              <img alt="Beauty Devices" src="images/devices.png" />
+              <div class="category-overlay"></div>
+              <div class="category-content">
+                <div class="category-number">05</div>
+                <h3>Beauty Devices</h3>
+              </div>
+            </div>
+            <div class="category-card" onclick="filterCategory('accessories')">
+              <img alt="Accessories" src="images/beauty.jpg" />
+              <div class="category-overlay"></div>
+              <div class="category-content">
+                <div class="category-number">06</div>
+                <h3>Accessories</h3>
+              </div>
+            </div>
+            <div class="category-card" onclick="filterCategory('mask')">
+              <img alt="Face Masks" src="images/mask.png" />
+              <div class="category-overlay"></div>
+              <div class="category-content">
+                <div class="category-number">07</div>
+                <h3>Masks</h3>
+              </div>
+            </div>
+            <div class="category-card" onclick="filterCategory('bodycare')">
+              <img
+                src="images/bodycare.png"
+                alt="Body Care"
+                onerror="this.style.display = 'none'" />
+              <div class="category-overlay"></div>
+              <div class="category-content">
+                <div class="category-number">08</div>
+                <h3>Body Care</h3>
+              </div>
+            </div>
+            <div class="category-card" onclick="filterCategory('eyecare')">
+              <img
+                src="images/eyecare.png"
+                alt="Eye Care"
+                onerror="this.style.display = 'none'" />
+              <div class="category-overlay"></div>
+              <div class="category-content">
+                <div class="category-number">09</div>
+                <h3>Eye Care</h3>
+              </div>
+            </div>
+            <div class="category-card" onclick="filterCategory('toner')">
+              <img
+                src="images/toner.png"
+                alt="Toners"
+                onerror="this.style.display = 'none'" />
+              <div class="category-overlay"></div>
+              <div class="category-content">
+                <div class="category-number">10</div>
+                <h3>Toners</h3>
+              </div>
+            </div>
+          </div>
+        </details>
       </div>
     </section>
 
     <!-- ================= PRODUCTS ================= -->
 
     <section class="products" id="products">
-      <span class="drop drop-14" aria-hidden="true"></span>
-      <span class="drop drop-19" aria-hidden="true"></span>
-      <span class="drop drop-23" aria-hidden="true"></span>
-      <span class="drop drop-8" aria-hidden="true"></span>
+      <span class="drop drop-3"></span>
 
-<div class="container">
+      <div class="container">
         <div class="section-head">
           <div>
             <h2>Featured Products</h2>
@@ -3224,6 +3201,9 @@
             Accessories
           </button>
           <button class="filter-btn" data-filter="mask">Masks</button>
+          <button class="filter-btn" data-filter="bodycare">Body Care</button>
+          <button class="filter-btn" data-filter="eyecare">Eye Care</button>
+          <button class="filter-btn" data-filter="toner">Toners</button>
         </div>
 
         <div class="product-grid" id="productGrid"></div>
@@ -3303,10 +3283,9 @@
     <!-- ================= STORY ================= -->
 
     <section class="story" id="story">
-      <span class="drop drop-16" aria-hidden="true"></span>
-      <span class="drop drop-20" aria-hidden="true"></span>
+      <span class="drop drop-1"></span>
 
-<div class="container story-grid">
+      <div class="container story-grid">
         <img
           class="story-image"
           src="images/hero1.png"
@@ -3639,7 +3618,7 @@
           phone number provided.
         </p>
 
-        <p>📦 Estimated delivery time: <strong>1–2 business days</strong></p>
+        <p>📦 Estimated delivery time: <strong>1–3 business days</strong></p>
 
         <p>
           If you have questions, contact us by email: hello@skinsea.ge or via
@@ -4541,6 +4520,142 @@
           stock: 0,
         },
       ];
+
+      // English catalog image overrides for the six new SKINSEA products.
+      // Keep filenames in sync with the Georgian storefront.
+      const plannedNewProducts = [
+        {
+          id: 900001,
+          brand: "Anua",
+          name: "Collagen Retinol Refining Gua Sha Cream",
+          category: "cream",
+          image: "images/anuaguasha.png",
+          images: ["images/anuaguasha.png", "images/anuaguasha1.png"],
+          volume: "80 ml",
+          description:
+            "A collagen and retinol cream for hydration and smoother-looking skin.",
+          details:
+            "A moisturizing face cream with a gua sha-style applicator to complement a facial massage routine.",
+          skinType:
+            "Normal, dry and combination skin; introduce carefully if sensitive to retinol.",
+          benefits:
+            "Hydration • Smoother-looking texture • Supports firmer-looking skin",
+          ingredients:
+            "Collagen and retinol; check packaging for the full INCI list.",
+          usage:
+            "Apply a small amount in the evening, starting 2–3 times weekly. Avoid the eye area and use SPF during the day. Avoid retinoids during pregnancy or breastfeeding.",
+        },
+        {
+          id: 900002,
+          brand: "Anua",
+          name: "Heartleaf 77 Soothing Toner",
+          category: "toner",
+          image: "images/anuatoner.png",
+          images: ["images/anuatoner.png"],
+          volume: "250 ml",
+          description:
+            "A lightweight toner with 77% heartleaf extract to soothe and hydrate skin.",
+          details:
+            "A watery daily toner designed to calm the feel of irritated skin after cleansing.",
+          skinType: "All skin types, including sensitive and oily-prone skin.",
+          benefits: "Soothing • Hydration • Lightweight feel",
+          ingredients:
+            "Heartleaf extract (77%), glycerin, betaine and panthenol; check the packaging.",
+          usage:
+            "Apply after cleansing with hands or a cotton pad, then follow with serum and moisturizer.",
+        },
+        {
+          id: 900003,
+          brand: "Anua",
+          name: "Rice 70 Intensive Moisturizing Milk",
+          category: "cream",
+          image: "images/anuarice.png",
+          images: ["images/anuarice.png"],
+          volume: "150 ml",
+          description:
+            "A lightweight rice-based moisturizing milk that leaves skin soft and comfortable.",
+          details:
+            "A milky emulsion designed to hydrate and support the skin barrier.",
+          skinType:
+            "Normal, dry and combination skin; ideal for those who prefer light textures.",
+          benefits:
+            "Hydration • Softening • Barrier support • Radiant-looking skin",
+          ingredients:
+            "Rice bran water, niacinamide and glycerin; see packaging for full ingredients.",
+          usage:
+            "Apply to face and neck after toner and serum, morning or evening.",
+        },
+        {
+          id: 900004,
+          brand: "Anua",
+          name: "Zero-Cast Moisturizing Finish Sunscreen",
+          category: "sunscreen",
+          image: "images/anuaspf.png",
+          images: ["images/anuaspf.png"],
+          volume: "50 ml",
+          description:
+            "A daily sunscreen with a moisturizing finish designed to minimize white cast.",
+          details:
+            "Provides UV protection with a comfortable moisturizing finish; check the packaging for the exact protection rating.",
+          skinType: "Various skin types; patch test first if sensitive.",
+          benefits:
+            "Sun protection • Moisturizing finish • Reduced white-cast appearance",
+          ingredients:
+            "UV filters, niacinamide, glycerin and panthenol; see packaging for the full INCI list.",
+          usage:
+            "Apply generously to face and neck as the final morning skincare step. Reapply every two hours during sun exposure.",
+        },
+        {
+          id: 900005,
+          brand: "Medicube",
+          name: "Vanilla & Pistachio Deodorant",
+          category: "bodycare",
+          image: "images/deodorant.png",
+          images: ["images/deodorant.png"],
+          volume: "",
+          description:
+            "A vanilla and pistachio scented deodorant for everyday freshness.",
+          details:
+            "A body-care deodorant designed to help manage unwanted odor while providing a pleasant fragrance.",
+          skinType:
+            "For daily underarm use; do not apply to irritated or broken skin.",
+          benefits:
+            "Fresh feel • Odor control • Vanilla and pistachio fragrance",
+          ingredients:
+            "Check the product packaging for the complete ingredient list.",
+          usage:
+            "Apply to clean, dry underarms according to package directions.",
+        },
+        {
+          id: 900006,
+          brand: "Medicube",
+          name: "PDRN Pink Peptide Eye Cream",
+          category: "eyecare",
+          image: "images/medicubeeye.png",
+          images: ["images/medicubeeye.png"],
+          volume: "30 ml",
+          description:
+            "An eye cream with peptides and PDRN to hydrate and soften the appearance of fine lines.",
+          details:
+            "A moisturizing eye-area cream that supports smoother-looking skin.",
+          skinType: "Delicate eye-area skin; patch test if sensitive.",
+          benefits:
+            "Hydration • Smoother-looking fine lines • Supports elasticity",
+          ingredients:
+            "Peptides, PDRN, niacinamide and glycerin; see packaging for full INCI.",
+          usage:
+            "Gently tap a small amount around the orbital bone. Avoid direct contact with eyes.",
+        },
+      ].map((p) => ({
+        ...p,
+        country: "South Korea",
+        price: 0,
+        oldPrice: null,
+        badge: "",
+        available: false,
+        stock: 0,
+        comingSoon: true,
+      }));
 
       /* =========================================
                                      STATE
@@ -5975,7 +6090,8 @@
       async function loadStock() {
         const { data, error } = await supabaseClient
           .from("Products")
-          .select("*").order("id", { ascending: true });
+          .select("*")
+          .order("id", { ascending: true });
 
         if (error || !Array.isArray(data)) {
           console.error("PRODUCT PRICE/STOCK ERROR:", error);
@@ -5986,36 +6102,142 @@
         }
 
         const byId = new Map(data.map((row) => [Number(row.id), row]));
-        const previous = new Map(products.map(p => [Number(p.id), p]));
+        const previous = new Map(products.map((p) => [Number(p.id), p]));
         const english = (row, field, fallback = "") => {
           const value = row[field + "_en"];
           if (typeof value === "string" && value.trim()) return value;
           if (fallback) return fallback;
           const original = row[field];
-          return typeof original === "string" && !/[\u10A0-\u10FF\u1C90-\u1CBF]/.test(original) ? original : "";
+          return typeof original === "string" &&
+            !/[\u10A0-\u10FF\u1C90-\u1CBF]/.test(original)
+            ? original
+            : "";
         };
-        const next = data.filter(row => row.name && row.brand && row.category).map(row => {
-          const old = previous.get(Number(row.id)) || {};
-          const image = row.image || old.image || "images/favicon.png";
-          const jelly = /PDRN Collagen Glow Jelly Serum/i.test(row.name);
-          return {
-            ...old, id: Number(row.id), brand: row.brand, name: english(row, "name", row.name), category: row.category,
-            image, images: Array.isArray(row.images) && row.images.length ? row.images : [image],
-            badge: english(row, "badge", old.badge),
-            country: english(row, "country", old.country || "South Korea"),
-            volume: english(row, "volume", old.volume || (jelly ? "30 ml" : String(row.volume || "").replace(/მლ/g, "ml"))),
-            description: english(row, "description", old.description || (jelly ? "A lightweight jelly serum for hydration, radiance and firmer-looking skin." : "")),
-            details: english(row, "details", old.details || (jelly ? "A jelly-textured facial serum formulated with PDRN, collagen water and niacinamide." : "")),
-            skinType: english(row, "skin_type", old.skinType || (jelly ? "Especially suitable for dehydrated and dull-looking skin." : "")),
-            benefits: english(row, "benefits", old.benefits || (jelly ? "Hydration • Radiance • Supports elasticity • Smoother-looking texture" : "")),
-            ingredients: english(row, "ingredients", old.ingredients || (jelly ? "PDRN (Salmon DNA), 65% Collagen Water, 5% Niacinamide. See packaging for the full ingredient list." : "")),
-            usage: english(row, "usage", old.usage || (jelly ? "Apply a small amount to cleansed skin, gently spread and follow with moisturizer." : "")),
-          };
-        });
-        products.splice(0, products.length, ...next);
+        const normalizeCatalogName = (value) =>
+          String(value || "")
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, "");
+        const plannedKeys = [
+          ["collagen", "retinol", "gua", "sha"],
+          ["heartleaf", "77", "toner"],
+          ["rice", "70", "milk"],
+          ["zero", "cast", "sunscreen"],
+          ["vanilla", "pistachio", "deodorant"],
+          ["pdrn", "peptide", "eye", "cream"],
+        ];
+        const findPlanned = (row) => {
+          const name = normalizeCatalogName(
+            `${row.brand} ${row.name} ${row.name_en || ""}`,
+          );
+          return plannedNewProducts.find(
+            (p, i) =>
+              normalizeCatalogName(p.brand) ===
+                normalizeCatalogName(row.brand) &&
+              (name.includes(normalizeCatalogName(p.name)) ||
+                plannedKeys[i].every((word) => name.includes(word))),
+          );
+        };
+        const matchedPlannedIds = new Set();
+        const next = data
+          .filter((row) => row.name && row.brand && row.category)
+          .map((row) => {
+            const old = previous.get(Number(row.id)) || {};
+            const planned = findPlanned(row);
+            if (planned) matchedPlannedIds.add(planned.id);
+            const image =
+              planned?.image || row.image || old.image || "images/favicon.png";
+            const jelly = /PDRN Collagen Glow Jelly Serum/i.test(row.name);
+            return {
+              ...old,
+              ...(planned || {}),
+              id: Number(row.id),
+              brand: row.brand,
+              name: english(row, "name", row.name),
+              category: row.category,
+              image,
+              images: planned?.images?.length
+                ? planned.images
+                : Array.isArray(row.images) && row.images.length
+                  ? row.images
+                  : [image],
+              badge: english(row, "badge", old.badge),
+              country: english(row, "country", old.country || "South Korea"),
+              volume: english(
+                row,
+                "volume",
+                planned?.volume ||
+                  old.volume ||
+                  (jelly
+                    ? "30 ml"
+                    : String(row.volume || "")
+                        .replace(/მლ/g, "ml")
+                        .replace(/გ(?![ა-ჰ])/g, "g")),
+              ),
+              description: english(
+                row,
+                "description",
+                planned?.description ||
+                  old.description ||
+                  (jelly
+                    ? "A lightweight jelly serum for hydration, radiance and firmer-looking skin."
+                    : ""),
+              ),
+              details: english(
+                row,
+                "details",
+                planned?.details ||
+                  old.details ||
+                  (jelly
+                    ? "A jelly-textured facial serum formulated with PDRN, collagen water and niacinamide."
+                    : ""),
+              ),
+              skinType: english(
+                row,
+                "skin_type",
+                planned?.skinType ||
+                  old.skinType ||
+                  (jelly
+                    ? "Especially suitable for dehydrated and dull-looking skin."
+                    : ""),
+              ),
+              benefits: english(
+                row,
+                "benefits",
+                planned?.benefits ||
+                  old.benefits ||
+                  (jelly
+                    ? "Hydration • Radiance • Supports elasticity • Smoother-looking texture"
+                    : ""),
+              ),
+              ingredients: english(
+                row,
+                "ingredients",
+                planned?.ingredients ||
+                  old.ingredients ||
+                  (jelly
+                    ? "PDRN (Salmon DNA), 65% Collagen Water, 5% Niacinamide. See packaging for the full ingredient list."
+                    : ""),
+              ),
+              usage: english(
+                row,
+                "usage",
+                planned?.usage ||
+                  old.usage ||
+                  (jelly
+                    ? "Apply a small amount to cleansed skin, gently spread and follow with moisturizer."
+                    : ""),
+              ),
+            };
+          });
+        const plannedMissing = plannedNewProducts.filter(
+          (p) => !matchedPlannedIds.has(p.id),
+        );
+        products.splice(0, products.length, ...next, ...plannedMissing);
         products.forEach((product) => {
           const row = byId.get(Number(product.id));
-          product.comingSoon = row?.coming_soon === true;
+          product.comingSoon = row
+            ? row.coming_soon === true
+            : product.comingSoon === true;
           product.price =
             row && Number.isFinite(Number(row.price)) ? Number(row.price) : 0;
           product.stock =
