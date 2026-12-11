@@ -34,7 +34,6 @@
         height="1"
         width="1"
         src="https://www.facebook.com/tr?id=2061465828589604&ev=PageView&noscript=1"
-
     /></noscript>
     <!-- End Meta Pixel Code -->
     <link rel="icon" type="image/png" href="images/favicon.png" />
@@ -43,18 +42,27 @@
 
     <title>კორეული კოსმეტიკა საქართველოში | SKINSEA — ონლაინ მაღაზია</title>
 
-    <meta name="description" content="ორიგინალი კორეული კოსმეტიკა SKINSEA-ში. აღმოაჩინე Medicube, Anua,  და სხვა კორეული კანის მოვლის პროდუქტები ონლაინ, საქართველოში." />
+    <meta
+      name="description"
+      content="ორიგინალი კორეული კოსმეტიკა SKINSEA-ში. აღმოაჩინე Medicube, Anua,  და სხვა კორეული კანის მოვლის პროდუქტები ონლაინ, საქართველოში." />
 
     <!-- SKINSEA search engine and social sharing metadata -->
     <link rel="canonical" href="https://skinsea.ge/" />
     <link rel="alternate" hreflang="ka" href="https://skinsea.ge/" />
-    <link rel="alternate" hreflang="en" href="https://skinsea.ge/index-en.html" />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://skinsea.ge/index-en.html" />
     <link rel="alternate" hreflang="x-default" href="https://skinsea.ge/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="SKINSEA" />
     <meta property="og:locale" content="ka_GE" />
-    <meta property="og:title" content="კორეული კოსმეტიკა საქართველოში | SKINSEA — ონლაინ მაღაზია" />
-    <meta property="og:description" content="ორიგინალი კორეული კოსმეტიკა SKINSEA-ში. აღმოაჩინე Medicube, Anua,  და სხვა კორეული კანის მოვლის პროდუქტები ონლაინ, საქართველოში." />
+    <meta
+      property="og:title"
+      content="კორეული კოსმეტიკა საქართველოში | SKINSEA — ონლაინ მაღაზია" />
+    <meta
+      property="og:description"
+      content="ორიგინალი კორეული კოსმეტიკა SKINSEA-ში. აღმოაჩინე Medicube, Anua,  და სხვა კორეული კანის მოვლის პროდუქტები ონლაინ, საქართველოში." />
     <meta property="og:url" content="https://skinsea.ge/" />
     <meta name="twitter:card" content="summary" />
 
@@ -648,6 +656,27 @@
         max-width: 460px;
         line-height: 1.7;
         font-size: 14px;
+      }
+
+
+      /* Compact expandable category gallery */
+      .category-more { margin-top: 22px; }
+      .category-more-toggle {
+        display: flex; align-items: center; justify-content: center; gap: 12px;
+        width: 100%; padding: 16px 22px; border: 1px solid #b9d5df;
+        border-radius: 16px; background: #f1f8fa; color: #315e6c;
+        font: inherit; font-weight: 600; cursor: pointer; list-style: none;
+        transition: background .2s ease;
+      }
+      .category-more-toggle::-webkit-details-marker { display: none; }
+      .category-more-toggle:hover { background: #e4f1f5; }
+      .category-more-chevron { font-size: 23px; line-height: 1; transition: transform .2s ease; }
+      .category-more[open] .category-more-chevron { transform: rotate(180deg); }
+      .category-grid-extra { margin-top: 20px; }
+      @media (max-width: 767px) {
+        .category-grid-featured, .category-grid-extra { grid-template-columns: 1fr; }
+        .category-more { margin-top: 16px; }
+        .category-more-toggle { min-height: 52px; }
       }
 
       /* ================= CATEGORIES ================= */
@@ -2697,65 +2726,245 @@
       /* SKINSEA — extra soft water droplets (decorative only) */
       .drop {
         z-index: 0;
-        background: linear-gradient(145deg, rgba(255,255,255,.52), rgba(111,174,194,.16) 55%, rgba(63,132,156,.10));
-        box-shadow: inset 3px 4px 9px rgba(255,255,255,.5), 2px 6px 16px rgba(63,132,156,.055);
+        background: linear-gradient(
+          145deg,
+          rgba(255, 255, 255, 0.52),
+          rgba(111, 174, 194, 0.16) 55%,
+          rgba(63, 132, 156, 0.1)
+        );
+        box-shadow:
+          inset 3px 4px 9px rgba(255, 255, 255, 0.5),
+          2px 6px 16px rgba(63, 132, 156, 0.055);
       }
-      .hero > .container, .products > .container, .story > .container { position: relative; z-index: 1; }
-      .drop-4 { width: 28px; height: 37px; top: 17%; left: 9%; }
-      .drop-5 { width: 52px; height: 69px; top: 39%; left: 1%; }
-      .drop-6 { width: 22px; height: 30px; bottom: 13%; left: 17%; }
-      .drop-7 { width: 38px; height: 49px; top: 12%; right: 25%; }
-      .drop-8 { width: 24px; height: 33px; bottom: 23%; right: 2%; }
-      .drop-9 { width: 62px; height: 78px; top: 49%; right: 1%; }
-      .drop-10 { width: 17px; height: 23px; top: 32%; right: 11%; }
-      .drop-11 { width: 36px; height: 46px; bottom: 7%; left: 37%; }
+      .hero > .container,
+      .products > .container,
+      .story > .container {
+        position: relative;
+        z-index: 1;
+      }
+      .drop-4 {
+        width: 28px;
+        height: 37px;
+        top: 17%;
+        left: 9%;
+      }
+      .drop-5 {
+        width: 52px;
+        height: 69px;
+        top: 39%;
+        left: 1%;
+      }
+      .drop-6 {
+        width: 22px;
+        height: 30px;
+        bottom: 13%;
+        left: 17%;
+      }
+      .drop-7 {
+        width: 38px;
+        height: 49px;
+        top: 12%;
+        right: 25%;
+      }
+      .drop-8 {
+        width: 24px;
+        height: 33px;
+        bottom: 23%;
+        right: 2%;
+      }
+      .drop-9 {
+        width: 62px;
+        height: 78px;
+        top: 49%;
+        right: 1%;
+      }
+      .drop-10 {
+        width: 17px;
+        height: 23px;
+        top: 32%;
+        right: 11%;
+      }
+      .drop-11 {
+        width: 36px;
+        height: 46px;
+        bottom: 7%;
+        left: 37%;
+      }
       @media (max-width: 600px) {
-        .drop { opacity: .55; }
-        .drop-5, .drop-9, .drop-11 { display: none; }
-        .drop-4 { left: 3%; }
-        .drop-7 { right: 4%; }
+        .drop {
+          opacity: 0.55;
+        }
+        .drop-5,
+        .drop-9,
+        .drop-11 {
+          display: none;
+        }
+        .drop-4 {
+          left: 3%;
+        }
+        .drop-7 {
+          right: 4%;
+        }
       }
 
       /* SKINSEA visible aqua droplets — stronger contrast, still behind content */
-      .hero > .drop, .products > .drop, .story > .drop {
+      .hero > .drop,
+      .products > .drop,
+      .story > .drop {
         opacity: 1 !important;
         display: block !important;
-        background: linear-gradient(135deg, rgba(255,255,255,.96) 0%, rgba(159,219,236,.77) 35%, rgba(74,155,184,.48) 78%, rgba(48,124,156,.32) 100%);
-        border: 1px solid rgba(74,151,179,.32);
-        box-shadow: inset 5px 5px 10px rgba(255,255,255,.85), inset -5px -7px 11px rgba(58,134,164,.19), 4px 8px 16px rgba(51,124,151,.15);
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.96) 0%,
+          rgba(159, 219, 236, 0.77) 35%,
+          rgba(74, 155, 184, 0.48) 78%,
+          rgba(48, 124, 156, 0.32) 100%
+        );
+        border: 1px solid rgba(74, 151, 179, 0.32);
+        box-shadow:
+          inset 5px 5px 10px rgba(255, 255, 255, 0.85),
+          inset -5px -7px 11px rgba(58, 134, 164, 0.19),
+          4px 8px 16px rgba(51, 124, 151, 0.15);
         pointer-events: none;
       }
-      .hero > .drop::after, .products > .drop::after, .story > .drop::after {
-        content: ""; position: absolute; top: 17%; left: 22%; width: 25%; height: 17%;
-        border-radius: 50%; background: rgba(255,255,255,.82); filter: blur(2px);
+      .hero > .drop::after,
+      .products > .drop::after,
+      .story > .drop::after {
+        content: "";
+        position: absolute;
+        top: 17%;
+        left: 22%;
+        width: 25%;
+        height: 17%;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.82);
+        filter: blur(2px);
       }
-      .drop-12 {width:46px;height:59px;top:7%;left:22%}
-      .drop-13 {width:32px;height:41px;top:27%;left:1%}
-      .drop-14 {width:60px;height:75px;top:58%;left:6%}
-      .drop-15 {width:25px;height:33px;top:72%;left:28%}
-      .drop-16 {width:50px;height:65px;top:8%;right:3%}
-      .drop-17 {width:30px;height:40px;top:34%;right:5%}
-      .drop-18 {width:64px;height:82px;bottom:8%;right:9%}
-      .drop-19 {width:21px;height:28px;bottom:17%;right:31%}
-      .drop-20 {width:37px;height:48px;top:4%;left:48%}
-      .drop-21 {width:27px;height:36px;bottom:4%;left:52%}
-      .drop-22 {width:45px;height:59px;top:43%;right:16%}
-      .drop-23 {width:19px;height:26px;top:17%;left:36%}
-      @media(max-width:600px){
-        .hero > .drop, .products > .drop, .story > .drop {opacity:.78 !important;}
-        .drop-12,.drop-20,.drop-23 {display:none !important;}
-        .drop-14 {left:0%;width:40px;height:52px}
-        .drop-18 {right:0%;width:43px;height:57px}
-        .drop-22 {right:0%;width:29px;height:39px}
+      .drop-12 {
+        width: 46px;
+        height: 59px;
+        top: 7%;
+        left: 22%;
+      }
+      .drop-13 {
+        width: 32px;
+        height: 41px;
+        top: 27%;
+        left: 1%;
+      }
+      .drop-14 {
+        width: 60px;
+        height: 75px;
+        top: 58%;
+        left: 6%;
+      }
+      .drop-15 {
+        width: 25px;
+        height: 33px;
+        top: 72%;
+        left: 28%;
+      }
+      .drop-16 {
+        width: 50px;
+        height: 65px;
+        top: 8%;
+        right: 3%;
+      }
+      .drop-17 {
+        width: 30px;
+        height: 40px;
+        top: 34%;
+        right: 5%;
+      }
+      .drop-18 {
+        width: 64px;
+        height: 82px;
+        bottom: 8%;
+        right: 9%;
+      }
+      .drop-19 {
+        width: 21px;
+        height: 28px;
+        bottom: 17%;
+        right: 31%;
+      }
+      .drop-20 {
+        width: 37px;
+        height: 48px;
+        top: 4%;
+        left: 48%;
+      }
+      .drop-21 {
+        width: 27px;
+        height: 36px;
+        bottom: 4%;
+        left: 52%;
+      }
+      .drop-22 {
+        width: 45px;
+        height: 59px;
+        top: 43%;
+        right: 16%;
+      }
+      .drop-23 {
+        width: 19px;
+        height: 26px;
+        top: 17%;
+        left: 36%;
+      }
+      @media (max-width: 600px) {
+        .hero > .drop,
+        .products > .drop,
+        .story > .drop {
+          opacity: 0.78 !important;
+        }
+        .drop-12,
+        .drop-20,
+        .drop-23 {
+          display: none !important;
+        }
+        .drop-14 {
+          left: 0%;
+          width: 40px;
+          height: 52px;
+        }
+        .drop-18 {
+          right: 0%;
+          width: 43px;
+          height: 57px;
+        }
+        .drop-22 {
+          right: 0%;
+          width: 29px;
+          height: 39px;
+        }
       }
       /* About us: only two small, discreet droplets */
-      .story > .drop.drop-16 { width: 19px !important; height: 25px !important; top: 12%; right: 5%; opacity: .6 !important; }
-      .story > .drop.drop-20 { width: 14px !important; height: 19px !important; top: 70%; left: 4%; opacity: .5 !important; }
-      @media (max-width: 600px) {
-        .story > .drop.drop-16 { width: 15px !important; height: 20px !important; right: 3%; }
-        .story > .drop.drop-20 { display: none !important; }
+      .story > .drop.drop-16 {
+        width: 19px !important;
+        height: 25px !important;
+        top: 12%;
+        right: 5%;
+        opacity: 0.6 !important;
       }
-    
+      .story > .drop.drop-20 {
+        width: 14px !important;
+        height: 19px !important;
+        top: 70%;
+        left: 4%;
+        opacity: 0.5 !important;
+      }
+      @media (max-width: 600px) {
+        .story > .drop.drop-16 {
+          width: 15px !important;
+          height: 20px !important;
+          right: 3%;
+        }
+        .story > .drop.drop-20 {
+          display: none !important;
+        }
+      }
+
       /* Desktop product gallery: show the complete square photo without cropping.
          Mobile gallery remains unchanged. */
       @media (min-width: 601px) {
@@ -3033,7 +3242,7 @@
           </div>
         </div>
 
-        <div class="category-grid">
+        <div class="category-grid category-grid-featured">
           <div class="category-card" onclick="filterCategory('serum')">
             <img src="images/storyy.jpg" alt="შრატები" />
 
@@ -3057,28 +3266,33 @@
               <h3>კრემები</h3>
             </div>
           </div>
-          <div class="category-card" onclick="filterCategory('cleanser')">
-            <img src="images/cleanser1.png" alt="სახის გამწმენდი საშუალებები" />
-
-            <div class="category-overlay"></div>
-
-            <div class="category-content">
-              <div class="category-number">03</div>
-              <h3>სახის გამწმენდი საშუალებები</h3>
-            </div>
-          </div>
-
           <div class="category-card" onclick="filterCategory('sunscreen')">
             <img src="images/spf.png" alt="მზისგან დამცავი კრემები" />
 
             <div class="category-overlay"></div>
 
             <div class="category-content">
-              <div class="category-number">04</div>
+              <div class="category-number">03</div>
 
               <h3>მზისგან დამცავი კრემები</h3>
             </div>
           </div>
+        </div>
+
+        <details class="category-more" id="category-more">
+          <summary class="category-more-toggle"><span data-ka="ყველა კატეგორიის ნახვა" data-en="View all categories">ყველა კატეგორიის ნახვა</span><span class="category-more-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="category-grid category-grid-extra">
+          <div class="category-card" onclick="filterCategory('cleanser')">
+            <img src="images/cleanser1.png" alt="სახის გამწმენდი საშუალებები" />
+
+            <div class="category-overlay"></div>
+
+            <div class="category-content">
+              <div class="category-number">04</div>
+              <h3>სახის გამწმენდი საშუალებები</h3>
+            </div>
+          </div>
+
           <div class="category-card" onclick="filterCategory('devices')">
             <img src="images/devices.png" alt="სილამაზის აპარატები" />
             <div class="category-overlay"></div>
@@ -3104,7 +3318,33 @@
               <h3>ნიღბები</h3>
             </div>
           </div>
+          <div class="category-card" onclick="filterCategory('bodycare')" style="background:linear-gradient(145deg,#dceef0,#a9cbd5)"> 
+            <img src="images/bodycare.png" alt="სხეულის მოვლა" />
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <div class="category-number">08</div>
+              <h3>სხეულის მოვლა</h3>
+            </div>
+          </div>
+          <div class="category-card" onclick="filterCategory('eyecare')" style="background:linear-gradient(145deg,#e7e8f5,#a9cbd5)">
+            <img src="images/eyecare.png" alt="თვალის მოვლა" />
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <div class="category-number">09</div>
+              <h3>თვალის მოვლა</h3>
+            </div>
+          </div>
+          <div class="category-card" onclick="filterCategory('toner')" style="background:linear-gradient(145deg,#f4e9dc,#a9cbd5)"> 
+            <img src="images/toner.png" alt="ტონერები" />
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <div class="category-number">10</div>
+              <h3>ტონერები</h3>
+            </div>
+          </div>
         </div>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -3149,6 +3389,9 @@
             აქსესუარები
           </button>
           <button class="filter-btn" data-filter="mask">ნიღბები</button>
+          <button class="filter-btn" data-filter="bodycare">სხეულის მოვლა</button>
+          <button class="filter-btn" data-filter="eyecare">თვალის მოვლა</button>
+          <button class="filter-btn" data-filter="toner">ტონერები</button>
         </div>
 
         <div class="product-grid" id="productGrid"></div>
@@ -4029,11 +4272,11 @@
           price: 0,
           oldPrice: null,
           badge: "",
-         image: "images/skin1004-hyalu-cica-sun.png",
-images: [
-  "images/skin1004-hyalu-cica-sun.png",
-  "images/skin1004-hyalu-cica-sun2.png",
-],
+          image: "images/skin1004-hyalu-cica-sun.png",
+          images: [
+            "images/skin1004-hyalu-cica-sun.png",
+            "images/skin1004-hyalu-cica-sun2.png",
+          ],
           country: "სამხრეთ კორეა",
           volume: "50 მლ",
 
@@ -4514,6 +4757,142 @@ images: [
           available: false,
           stock: 0,
         },
+      ];
+
+      // SKINSEA: six newly planned products, shown as coming soon until added to Supabase.
+      const plannedNewProducts = [
+        {
+          id: 900001,
+          brand: "Anua",
+          name: "Collagen Retinol Refining Gua Sha Cream",
+          category: "cream",
+          price: 0,
+          oldPrice: null,
+          badge: "",
+          image: "images/anuaguasha.png",
+          images: ["images/anuaguasha.png", "images/anuaguasha1.png"],
+          country: "სამხრეთ კორეა",
+          volume: "80 მლ",
+          description: "კოლაგენისა და რეტინოლის შემცველი სახის კრემი, რომელიც ხელს უწყობს კანის დატენიანებასა და უფრო გლუვ იერს.",
+          details: "Anua Collagen Retinol Refining Gua Sha Cream აერთიანებს დამატენიანებელ მოვლას და გუა-შას ტიპის აპლიკატორით მასაჟის შესაძლებლობას. ფორმულა შექმნილია კანის ტექსტურისა და სიმკვრივის იერის გასაუმჯობესებლად.",
+          skinType: "ნორმალური, მშრალი და კომბინირებული კანი; რეტინოლის მიმართ მგრძნობიარე კანზე გამოიყენეთ სიფრთხილით.",
+          benefits: "დატენიანება • კანის გლუვი იერი • ელასტიკურობის იერის მხარდაჭერა",
+          ingredients: "კოლაგენი • რეტინოლი; სრული INCI შეამოწმეთ შეფუთვაზე.",
+          usage: "საღამოს წაისვით მცირე რაოდენობით, თავიდან კვირაში 2–3-ჯერ. მოერიდეთ თვალის მიდამოს. დღისით გამოიყენეთ SPF. ორსულობისა და ძუძუთი კვებისას რეტინოიდები არ გამოიყენოთ.",
+          available: false,
+          stock: 0,
+          comingSoon: true
+        },
+        {
+          id: 900002,
+          brand: "Anua",
+          name: "Heartleaf 77 Soothing Toner",
+          category: "toner",
+          price: 0,
+          oldPrice: null,
+          badge: "",
+          image: "images/anuatoner.png",
+          images: ["images/anuatoner.png"],
+          country: "სამხრეთ კორეა",
+          volume: "250 მლ",
+          description: "77% ჰარტლიფის ექსტრაქტის შემცველი ტონერი კანის დასამშვიდებლად და მსუბუქი დატენიანებისთვის.",
+          details: "Anua Heartleaf 77 Soothing Toner არის წყლისებრი ტონერი, რომელიც ხელს უწყობს გაღიზიანებული კანის დამშვიდებასა და კომფორტის შეგრძნებას. ყოველდღიურ რუტინაში გამოიყენება დაბანის შემდეგ.",
+          skinType: "ყველა ტიპის კანი, მათ შორის მგრძნობიარე და ცხიმიანობისკენ მიდრეკილი.",
+          benefits: "დამშვიდება • დატენიანება • მსუბუქი ტექსტურა",
+          ingredients: "ჰარტლიფის (Houttuynia cordata) ექსტრაქტი 77% • გლიცერინი • ბეტაინი • პანთენოლი",
+          usage: "დაბანის შემდეგ დაიტანეთ ხელისგულებით ან ბამბის დისკით; შემდეგ გამოიყენეთ შრატი და კრემი.",
+          available: false,
+          stock: 0,
+          comingSoon: true
+        },
+        {
+          id: 900003,
+          brand: "Anua",
+          name: "Rice 70 Intensive Moisturizing Milk",
+          category: "cream",
+          price: 0,
+          oldPrice: null,
+          badge: "",
+          image: "images/anuarice.png",
+          images: ["images/anuarice.png"],
+          country: "სამხრეთ კორეა",
+          volume: "150 მლ",
+          description: "ბრინჯის წყლის შემცველი მსუბუქი რძისებრი დამატენიანებელი ლოსიონი, რომელიც კანს რბილ და კომფორტულ იერს ანიჭებს.",
+          details: "Anua Rice 70 Intensive Moisturizing Milk არის მსუბუქი რძისებრი ემულსია ბრინჯის წყლით, რომელიც ხელს უწყობს დატენიანებასა და კანის ბარიერის მოვლას.",
+          skinType: "ნორმალური, მშრალი და კომბინირებული კანი; მსუბუქი ტექსტურის მოყვარულთათვის.",
+          benefits: "დატენიანება • დარბილება • კანის ბარიერის მხარდაჭერა • ბუნებრივი ბზინვარების იერი",
+          ingredients: "ბრინჯის ქატოს წყალი (71%, პროდუქტის გვერდზე მითითებული INCI-ის მიხედვით) • ნიაცინამიდი • გლიცერინი",
+          usage: "გამოიყენეთ ტონერისა და შრატის შემდეგ. დაიტანეთ სახესა და კისერზე დილით ან საღამოს.",
+          available: false,
+          stock: 0,
+          comingSoon: true
+        },
+        {
+          id: 900004,
+          brand: "Anua",
+          name: "Zero-Cast Moisturizing Finish Sunscreen",
+          category: "sunscreen",
+          price: 0,
+          oldPrice: null,
+          badge: "",
+          image: "images/anuaspf.png",
+          images: ["images/anuaspf.png"],
+          country: "სამხრეთ კორეა",
+          volume: "50 მლ",
+          description: "ყოველდღიური მზისგან დამცავი კრემი მსუბუქი, დამატენიანებელი დასრულებით, რომელიც შექმნილია თეთრი კვალის შესამცირებლად.",
+          details: "Anua Zero-Cast Moisturizing Finish Sunscreen იცავს კანს მზის ულტრაიისფერი გამოსხივებისგან და უზრუნველყოფს კომფორტულ დასრულებას. დაცვის ზუსტი მაჩვენებელი გადაამოწმეთ შეფუთვაზე.",
+          skinType: "სხვადასხვა ტიპის კანი; მგრძნობიარე კანზე წინასწარ გამოსცადეთ მცირე უბანზე.",
+          benefits: "მზისგან დაცვა • დამატენიანებელი დასრულება • თეთრი კვალის შემცირებისკენ მიმართული ფორმულა",
+          ingredients: "მზისგან დამცავი ფილტრები • ნიაცინამიდი • გლიცერინი • პანთენოლი; სრული INCI შეფუთვაზე.",
+          usage: "დილით დაიტანეთ უხვად სახესა და კისერზე, მოვლის ბოლო ეტაპზე. მზეზე ყოფნისას განაახლეთ ყოველ 2 საათში.",
+          available: false,
+          stock: 0,
+          comingSoon: true
+        },
+        {
+          id: 900005,
+          brand: "Medicube",
+          name: "Vanilla & Pistachio Deodorant",
+          category: "bodycare",
+          price: 0,
+          oldPrice: null,
+          badge: "",
+          image: "images/deodorant.png",
+          images: ["images/deodorant.png"],
+          country: "სამხრეთ კორეა",
+          volume: "",
+          description: "ვანილისა და ფისტას არომატის დეოდორანტი ყოველდღიური სისუფთავისა და კომფორტის შეგრძნებისთვის.",
+          details: "Medicube Vanilla & Pistachio Deodorant არის სხეულის მოვლის პროდუქტი, რომელიც შექმნილია არასასურველი სუნის კონტროლისა და სასიამოვნო არომატისთვის. კონკრეტული მოქმედება და ფორმულა გადაამოწმეთ შეფუთვაზე.",
+          skinType: "იღლიის კანის ყოველდღიური მოვლისთვის; დაზიანებულ ან გაღიზიანებულ კანზე ნუ გამოიყენებთ.",
+          benefits: "სისუფთავის შეგრძნება • სუნის კონტროლი • ვანილისა და ფისტას არომატი",
+          ingredients: "ზუსტი შემადგენლობა გადაამოწმეთ პროდუქტის შეფუთვაზე.",
+          usage: "გამოიყენეთ სუფთა, მშრალ იღლიის კანზე, შეფუთვაზე მითითებული წესით.",
+          available: false,
+          stock: 0,
+          comingSoon: true
+        },
+        {
+          id: 900006,
+          brand: "Medicube",
+          name: "PDRN Pink Peptide Eye Cream",
+          category: "eyecare",
+          price: 0,
+          oldPrice: null,
+          badge: "",
+          image: "images/medicubeeye.png",
+          images: ["images/medicubeeye.png"],
+          country: "სამხრეთ კორეა",
+          volume: "30 მლ",
+          description: "თვალის მიდამოს კრემი პეპტიდებითა და PDRN კომპონენტით, რომელიც ხელს უწყობს დატენიანებას და წვრილი ხაზების იერის შემცირებას.",
+          details: "Medicube PDRN Pink Peptide Eye Cream არის თვალის ირგვლივ ნაზი კანის მოვლის კრემი. დამატენიანებელი კომპონენტები და პეპტიდები ხელს უწყობს კანის უფრო გლუვ და მოვლილ იერს.",
+          skinType: "თვალის მიდამოს კანი; მგრძნობელობის შემთხვევაში პირველად მცირე რაოდენობით სცადეთ.",
+          benefits: "დატენიანება • წვრილი ხაზების იერის შემცირება • კანის ელასტიკურობის მხარდაჭერა",
+          ingredients: "პეპტიდები • PDRN კომპონენტი • ნიაცინამიდი • გლიცერინი; სრული INCI შეფუთვაზე.",
+          usage: "დაიტანეთ მცირე რაოდენობა თვალის ირგვლივ, ძვალთან ახლოს, მსუბუქი შეხებით. მოარიდეთ თვალში მოხვედრას.",
+          available: false,
+          stock: 0,
+          comingSoon: true
+        }
       ];
 
       /* =========================================
@@ -5966,7 +6345,9 @@ images: [
         catalogReady = false;
         const { data, error } = await supabaseClient
           .from("Products")
-          .select("id, brand, name, category, price, stock, available, old_price, coming_soon, badge, image, images, country, volume, description, details, skin_type, benefits, ingredients, usage")
+          .select(
+            "id, brand, name, category, price, stock, available, old_price, coming_soon, badge, image, images, country, volume, description, details, skin_type, benefits, ingredients, usage",
+          )
           .order("id", { ascending: true });
 
         if (error || !Array.isArray(data)) {
@@ -5977,34 +6358,65 @@ images: [
           return;
         }
 
-        const previousProducts = new Map(products.map(p => [p.id, p]));
-        const dbProducts = new Map(data.map(item => [Number(item.id), item]));
-        const nextProducts = data.filter(row => row.name && row.brand && row.category).map(row => {
-          const old = previousProducts.get(Number(row.id)) || {};
-          const image = row.image || old.image || "images/favicon.png";
-          return {
-            ...old,
-            id: Number(row.id),
-            brand: row.brand,
-            name: row.name,
-            category: row.category,
-            badge: row.badge ?? old.badge ?? "",
-            image,
-            images: Array.isArray(row.images) && row.images.length ? row.images : [image],
-            country: row.country ?? old.country ?? "",
-            volume: row.volume ?? old.volume ?? "",
-            description: row.description ?? old.description ?? "",
-            details: row.details ?? old.details ?? "",
-            skinType: row.skin_type ?? old.skinType ?? "",
-            benefits: row.benefits ?? old.benefits ?? "",
-            ingredients: row.ingredients ?? old.ingredients ?? "",
-            usage: row.usage ?? old.usage ?? "",
-          };
-        });
-        products.splice(0, products.length, ...nextProducts);
+        const previousProducts = new Map(products.map((p) => [p.id, p]));
+        const dbProducts = new Map(data.map((item) => [Number(item.id), item]));
+        // Planned IDs (900001–900006) are temporary; the real Supabase ID wins.
+        // Match by brand + distinctive product-name words, even when a DB name
+        // includes a brand prefix, size, or a slightly different suffix.
+        const normalizeCatalogName = (value) => String(value || "")
+          .toLowerCase().replace(/[^a-z0-9]+/g, "");
+        const plannedKeys = [
+          ["collagen", "retinol", "gua", "sha"],
+          ["heartleaf", "77", "toner"],
+          ["rice", "70", "milk"],
+          ["zero", "cast", "sunscreen"],
+          ["vanilla", "pistachio", "deodorant"],
+          ["pdrn", "peptide", "eye", "cream"],
+        ];
+        const findPlanned = (brand, name) => {
+          const full = normalizeCatalogName(`${brand} ${name}`);
+          return plannedNewProducts.find((planned, i) => {
+            if (normalizeCatalogName(planned.brand) !== normalizeCatalogName(brand)) return false;
+            const expected = normalizeCatalogName(planned.name);
+            return full.includes(expected) || plannedKeys[i].every((word) => full.includes(word));
+          });
+        };
+        const matchedPlannedIds = new Set();
+        const nextProducts = data
+          .filter((row) => row.name && row.brand && row.category)
+          .map((row) => {
+            const old = previousProducts.get(Number(row.id)) || {};
+            const planned = findPlanned(row.brand, row.name);
+            if (planned) matchedPlannedIds.add(planned.id);
+            // Use the verified local image filenames for these six products.
+            const image = planned?.image || row.image || old.image || "images/favicon.png";
+            const images = planned?.images?.length ? planned.images :
+              (Array.isArray(row.images) && row.images.length ? row.images : [image]);
+            return {
+              ...old,
+              ...(planned || {}),
+              id: Number(row.id),
+              brand: row.brand,
+              name: row.name,
+              category: row.category,
+              badge: row.badge ?? planned?.badge ?? old.badge ?? "",
+              image,
+              images,
+              country: planned?.country || row.country || old.country || "",
+              volume: planned?.volume || row.volume || old.volume || "",
+              description: planned?.description || row.description || old.description || "",
+              details: planned?.details || row.details || old.details || "",
+              skinType: planned?.skinType || row.skin_type || old.skinType || "",
+              benefits: planned?.benefits || row.benefits || old.benefits || "",
+              ingredients: planned?.ingredients || row.ingredients || old.ingredients || "",
+              usage: planned?.usage || row.usage || old.usage || "",
+            };
+          });
+        const plannedMissing = plannedNewProducts.filter((p) => !matchedPlannedIds.has(p.id));
+        products.splice(0, products.length, ...nextProducts, ...plannedMissing);
         products.forEach((product) => {
           const dbProduct = dbProducts.get(product.id);
-          product.comingSoon = dbProduct?.coming_soon === true;
+          product.comingSoon = dbProduct ? dbProduct.coming_soon === true : product.comingSoon === true;
           const price = Number(dbProduct?.price);
           const stock = Number(dbProduct?.stock);
           product.price = Number.isFinite(price) && price > 0 ? price : 0;
