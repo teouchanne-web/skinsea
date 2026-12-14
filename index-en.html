@@ -2817,6 +2817,18 @@
           opacity: 0.62;
         }
       }
+          /* SKINSEA winter decorations: December 1 – January 13 */
+      .skinsea-snow-layer { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 1500; }
+      .skinsea-snowflake { position: absolute; top: -32px; color: #5c9db8; opacity: .88; user-select: none; line-height: 1; animation-name: skinsea-snowfall; animation-timing-function: linear; animation-iteration-count: infinite; animation-fill-mode: both; filter: drop-shadow(0 1px 2px rgba(255,255,255,.8)); }
+      @keyframes skinsea-snowfall { 0% { transform: translate3d(0,-35px,0) rotate(0deg); } 50% { transform: translate3d(calc(var(--drift) * .55), 52vh, 0) rotate(95deg); } 100% { transform: translate3d(var(--drift), 115vh, 0) rotate(190deg); } }
+      .skinsea-winter-corner { position: fixed; z-index: 1501; pointer-events: none; color: #5a99b2; font-size: 32px; opacity: .94; text-shadow: 0 0 12px rgba(255,255,255,.95); animation: skinsea-twinkle 3.8s ease-in-out infinite alternate; }
+      .skinsea-winter-corner.left { left: 16px; top: 145px; }
+      .skinsea-winter-corner.right { right: 17px; top: 145px; animation-delay: 1.7s; }
+      @keyframes skinsea-twinkle { from { opacity: .58; transform: scale(.92); } to { opacity: 1; transform: scale(1.14); } }
+      body.skinsea-winter .logo { position: relative; }
+      body.skinsea-winter .logo::after { content: '❄'; position: absolute; top: -11px; right: -15px; font-size: 21px; color: #4b91ad; pointer-events: none; animation: skinsea-twinkle 3s ease-in-out infinite alternate; }
+      @media (max-width: 600px) { .skinsea-winter-corner { font-size: 23px; } .skinsea-winter-corner.left { left: 5px; top: 125px; } .skinsea-winter-corner.right { right: 5px; top: 125px; } }
+
     </style>
     <script
       src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"
@@ -6385,6 +6397,46 @@
       document.addEventListener("DOMContentLoaded", () => {
         if (window.lucide) lucide.createIcons();
       });
+    </script>
+    <script>
+      // Seasonal visual decoration only. No changes to shopping functionality.
+      (function () {
+        const now = new Date();
+        const month = now.getMonth(); // 0 = January, 11 = December
+        const day = now.getDate();
+        if (!(month === 11 || (month === 0 && day <= 13))) return;
+        function addWinterDecor() {
+          if (!document.body || document.querySelector('.skinsea-snow-layer')) return;
+          document.body.classList.add('skinsea-winter');
+          const left = document.createElement('span');
+          left.className = 'skinsea-winter-corner left';
+          left.textContent = '✧ ❄';
+          left.setAttribute('aria-hidden', 'true');
+          const right = document.createElement('span');
+          right.className = 'skinsea-winter-corner right';
+          right.textContent = '❄ ✧';
+          right.setAttribute('aria-hidden', 'true');
+          document.body.append(left, right);
+          const layer = document.createElement('div');
+          layer.className = 'skinsea-snow-layer';
+          layer.setAttribute('aria-hidden', 'true');
+          const count = window.innerWidth <= 600 ? 12 : 24;
+          for (let i = 0; i < count; i++) {
+            const flake = document.createElement('span');
+            flake.className = 'skinsea-snowflake';
+            flake.textContent = i % 3 === 0 ? '✧' : '❄';
+            flake.style.left = ((i * 73 + 17) % 100) + '%';
+            flake.style.fontSize = (15 + (i * 7) % 13) + 'px';
+            flake.style.animationDuration = (8 + (i * 3) % 7) + 's';
+            flake.style.animationDelay = (-((i * 5) % 15)) + 's';
+            flake.style.setProperty('--drift', (((i * 17) % 90) - 45) + 'px');
+            layer.appendChild(flake);
+          }
+          document.body.appendChild(layer);
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addWinterDecor);
+        else addWinterDecor();
+      })();
     </script>
   </body>
 </html>
