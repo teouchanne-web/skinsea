@@ -5817,10 +5817,42 @@
         if (img) openLightbox(img.src, img.alt);
       }
 
-      // Verified SEO landing pages. Add new IDs only after confirming their URLs.
+      // Product SEO pages are discovered from the published product sitemap.
+      // This avoids maintaining a separate manual link for every product.
       const skinseaSeoProductPages = {
         3: "/medicube-3h-relief-cream-3.html",
       };
+      let skinseaSeoPagesPromise;
+      function skinseaLoadSeoPages() {
+        if (!skinseaSeoPagesPromise) {
+          skinseaSeoPagesPromise = fetch("/sitemap-products.xml", { cache: "no-cache" })
+            .then((response) => {
+              if (!response.ok) throw new Error("Product sitemap unavailable");
+              return response.text();
+            })
+            .then((xmlText) => {
+              const xml = new DOMParser().parseFromString(xmlText, "application/xml");
+              if (xml.querySelector("parsererror")) throw new Error("Invalid sitemap XML");
+              xml.querySelectorAll("loc").forEach((node) => {
+                try {
+                  const url = new URL(node.textContent.trim());
+                  if (url.origin !== window.location.origin) return;
+                  const match = url.pathname.match(/-(\\d+)\\.html$/);
+                  if (match) skinseaSeoProductPages[Number(match[1])] = url.pathname;
+                } catch (_) {}
+              });
+              return skinseaSeoProductPages;
+            })
+            .catch(() => skinseaSeoProductPages);
+        }
+        return skinseaSeoPagesPromise;
+      }
+      skinseaLoadSeoPages();
+      function skinseaSeoLinkHtml(url) {
+        return url
+          ? `<div style="margin-top: 14px;"><a href="${url}" style="display:inline-block;color:#3f849c;text-decoration:underline;text-underline-offset:3px;font-size:13px;font-weight:600;">პროდუქტის დეტალური გვერდი →</a></div>`
+          : "";
+      }
 
       function openProduct(id) {
         const product = products.find((p) => p.id === id);
@@ -5859,10 +5891,7 @@
                                             ${product.comingSoon ? "მალე გაყიდვაში" : "არ არის მარაგში"}
                                           </button>`;
 
-        const seoPageUrl = skinseaSeoProductPages[product.id];
-        const seoPageLinkHtml = seoPageUrl
-          ? `<div style="margin-top: 14px;"><a href="${seoPageUrl}" style="display:inline-block;color:#3f849c;text-decoration:underline;text-underline-offset:3px;font-size:13px;font-weight:600;">პროდუქტის დეტალური გვერდი →</a></div>`
-          : "";
+        const seoPageLinkHtml = skinseaSeoLinkHtml(skinseaSeoProductPages[product.id]);
 
         document.getElementById("productModalContent").innerHTML = `
 
@@ -5925,7 +5954,7 @@
 
 
                                             ${modalButtonHtml}
-                                            ${seoPageLinkHtml}
+                                            <div id="skinseaSeoPageLink">${seoPageLinkHtml}</div>
 
                                           </div>
 
@@ -5934,6 +5963,13 @@
                                       `;
 
         document.getElementById("productModal").classList.add("active");
+        skinseaLoadSeoPages().then((pages) => {
+          const target = document.getElementById("skinseaSeoPageLink");
+          const current = new URL(window.location.href).searchParams.get("product");
+          if (target && current === String(product.id)) {
+            target.innerHTML = skinseaSeoLinkHtml(pages[product.id]);
+          }
+        });
         const url = new URL(window.location.href);
         url.searchParams.set("product", product.id);
         window.history.pushState({}, "", url);
