@@ -5586,6 +5586,11 @@
         if (img) openLightbox(img.src, img.alt);
       }
 
+      // Verified SEO landing pages. Add new IDs only after confirming their URLs.
+      const skinseaSeoProductPages = {
+        3: "/medicube-3h-relief-cream-3.html",
+      };
+
       function openProduct(id) {
         const product = products.find((p) => p.id === id);
 
@@ -5624,6 +5629,11 @@
                                           >
                                             ${product.comingSoon ? "Coming Soon" : "Out of Stock"}
                                           </button>`;
+
+        const seoPageUrl = skinseaSeoProductPages[product.id];
+        const seoPageLinkHtml = seoPageUrl
+          ? `<div style="margin-top: 14px;"><a href="${seoPageUrl}" style="display:inline-block;color:#3f849c;text-decoration:underline;text-underline-offset:3px;font-size:13px;font-weight:600;">View full product page →</a></div>`
+          : "";
 
         document.getElementById("productModalContent").innerHTML = `
 
@@ -5686,6 +5696,7 @@
 
 
                                             ${modalButtonHtml}
+                                            ${seoPageLinkHtml}
 
                                           </div>
 
