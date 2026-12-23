@@ -5820,7 +5820,44 @@
       // Product SEO pages are discovered from the published product sitemap.
       // This avoids maintaining a separate manual link for every product.
       const skinseaSeoProductPages = {
+        1: "/anua-azelaic-acid-10-serum-1.html",
+        2: "/anua-niacinamide-10-txa-4-serum-2.html",
         3: "/medicube-3h-relief-cream-3.html",
+        4: "/medicube-azelaic-acid-16-bb-soothing-serum-4.html",
+        5: "/medicube-deep-vita-c-capsule-cream-5.html",
+        6: "/medicube-glutathione-glow-serum-6.html",
+        7: "/medicube-hyaluronic-moisturizing-capsule-cream-7.html",
+        8: "/medicube-kojic-acid-turmeric-vita-capsule-cream-8.html",
+        9: "/medicube-pdrn-pink-collagen-capsule-cream-9.html",
+        10: "/medicube-ultra-light-pdrn-pink-peptide-serum-10.html",
+        11: "/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-11.html",
+        12: "/skin1004-madagascar-centella-hyalu-teca-firming-cream-12.html",
+        13: "/skin1004-madagascar-centella-ampoule-13.html",
+        14: "/medicube-age-r-booster-pro-pink-edition-14.html",
+        15: "/anua-heartleaf-quercetinol-pore-deep-cleansing-foam-15.html",
+        16: "/medicube-txa-niacinamide-capsule-cream-16.html",
+        17: "/medicube-pore-brush-17.html",
+        18: "/medicube-collagen-jelly-cream-mini-18.html",
+        19: "/medicube-hyaluronic-ceramide-jelly-cream-19.html",
+        21: "/medicube-zero-foam-cleanser-21.html",
+        22: "/medicube-azelaic-acid-niacinamide-deep-clean-foam-cleanser-22.html",
+        23: "/anua-barrier-intensive-cream-kpop-demon-hunters-collaboration-23.html",
+        24: "/anua-barrier-reboot-water-gel-cream-kpop-demon-hunters-collaboration-24.html",
+        25: "/medicube-zero-pore-blackhead-mud-mask-25.html",
+        26: "/medicube-collagen-firming-sun-cream-26.html",
+        27: "/medicube-pdrn-collagen-glow-jelly-serum-27.html",
+        28: "/anua-rice-70-intensive-moisturizing-milk-28.html",
+        29: "/anua-zero-cast-moisturizing-finish-sunscreen-29.html",
+        30: "/medicube-pdrn-pink-peptide-eye-cream-30.html",
+        31: "/anua-collagen-retinol-refining-gua-sha-cream-31.html",
+        32: "/anua-heartleaf-77-soothing-toner-32.html",
+        33: "/medicube-vanilla-pistachio-deodorant-33.html",
+        34: "/skin1004-madagascar-centella-hyalu-teca-plumping-ampoule-34.html",
+        35: "/skin1004-madagascar-centella-poremizing-light-gel-cream-35.html",
+        36: "/skin1004-madagascar-centella-tea-trica-relief-ampoule-36.html",
+        37: "/skin1004-madagascar-centella-tone-brightening-capsule-ampoule-37.html",
+        38: "/skin1004-madagascar-centella-hyalu-teca-glass-skin-milk-38.html",
+        39: "/skin1004-madagascar-centella-air-fit-suncream-plus-spf50-pa-39.html",
       };
       let skinseaSeoPagesPromise;
       function skinseaLoadSeoPages() {
@@ -5966,7 +6003,7 @@
         skinseaLoadSeoPages().then((pages) => {
           const target = document.getElementById("skinseaSeoPageLink");
           const current = new URL(window.location.href).searchParams.get("product");
-          if (target && current === String(product.id)) {
+          if (target && document.getElementById("productModal").classList.contains("active") && current === String(product.id)) {
             target.innerHTML = skinseaSeoLinkHtml(pages[product.id]);
           }
         });
