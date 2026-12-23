@@ -5978,7 +5978,7 @@
             </div>
             <div class="product-detail-item">
               <strong>
-                მოცულობა: ${product.volume || "ინფორმაცია მალე დაემატება"}
+                მოცულობა: ${product.volume ? String(product.volume).replace(/მლ/g, "ml").replace(/გ(?=\s|$)/g, "g") : "ინფორმაცია მალე დაემატება"}
               </strong>
             </div>
 
