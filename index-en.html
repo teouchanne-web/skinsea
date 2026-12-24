@@ -6183,7 +6183,18 @@
                 : Array.isArray(row.images) && row.images.length
                   ? row.images
                   : [image],
-              badge: english(row, "badge", old.badge),
+              badge: (() => {
+                const name = String(row.name || "").toLowerCase();
+                const isNewSkin1004 =
+                  String(row.brand || "").toLowerCase() === "skin1004" &&
+                  [
+                    "hyalu-teca glass skin milk",
+                    "air-fit suncream plus",
+                    "centella toning toner",
+                    "tone brightening cleansing gel foam",
+                  ].some((term) => name.includes(term));
+                return isNewSkin1004 ? "NEW" : english(row, "badge", old.badge);
+              })(),
               country: english(row, "country", old.country || "South Korea"),
               volume: english(
                 row,
