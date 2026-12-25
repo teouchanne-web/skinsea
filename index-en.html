@@ -2829,6 +2829,19 @@
       body.skinsea-winter .logo::after { content: '❄'; position: absolute; top: -11px; right: -15px; font-size: 21px; color: #4b91ad; pointer-events: none; animation: skinsea-twinkle 3s ease-in-out infinite alternate; }
       @media (max-width: 600px) { .skinsea-winter-corner { font-size: 23px; } .skinsea-winter-corner.left { left: 5px; top: 125px; } .skinsea-winter-corner.right { right: 5px; top: 125px; } }
 
+      /* SKINSEA seasonal Christmas tree — disappears with winter decorations */
+      .skinsea-christmas-tree {
+        position: absolute; right: max(12px, calc((100vw - 1520px) / 2));
+        bottom: 14px; width: clamp(100px, 11vw, 155px); height: auto;
+        z-index: 4; pointer-events: none; user-select: none;
+        filter: drop-shadow(0 5px 8px rgba(38, 83, 94, .10));
+      }
+      @media (max-width: 900px) {
+        .skinsea-christmas-tree { width: 95px; right: 4px; bottom: 4px; }
+      }
+      @media (max-width: 600px) {
+        .skinsea-christmas-tree { width: 74px; right: 0; bottom: 3px; }
+      }
     </style>
     <script
       src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"
@@ -6455,6 +6468,17 @@
             layer.appendChild(flake);
           }
           document.body.appendChild(layer);
+          const hero = document.querySelector('.hero');
+          if (hero && !hero.querySelector('.skinsea-christmas-tree')) {
+            const tree = document.createElement('img');
+            tree.className = 'skinsea-christmas-tree';
+            tree.src = 'images/skinsea_christmas_tree.png';
+            tree.alt = '';
+            tree.setAttribute('aria-hidden', 'true');
+            tree.decoding = 'async';
+            hero.appendChild(tree);
+          }
+
         }
         if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addWinterDecor);
         else addWinterDecor();
